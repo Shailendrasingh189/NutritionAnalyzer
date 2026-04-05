@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f3fbf4;
+  --color-brand-500: #3a8a3f;
+  --color-brand-600: #2f7d32;
+
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+  --max-w-layout: 1240px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: #eef0f2;
+}
